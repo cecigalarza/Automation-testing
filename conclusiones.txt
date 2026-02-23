@@ -1,0 +1,18 @@
+Conclusiones del Proyecto de Automatización
+
+1. Cypress permite automatizar tanto pruebas E2E como pruebas API dentro del mismo proyecto, 
+lo cual facilita la integración de diferentes tipos de validaciones.
+
+2. La prueba E2E en SauceDemo se ejecutó correctamente, demostrando la capacidad de Cypress 
+para interactuar con elementos, navegar entre páginas y validar resultados visuales.
+
+3. Las pruebas API en Demoblaze evidenciaron que el servicio no siempre devuelve mensajes consistentes. 
+Por ello, se ajustaron las validaciones para centrarse en respuestas estables como el código de estado 
+y la existencia del cuerpo de la respuesta.
+
+4. El proyecto demuestra un flujo completo de automatización:
+   - Interacción con UI
+   - Validación de procesos de negocio
+   - Validación de servicios API
+
+5. El resultado final es un proyecto funcional, modular y listo para ser presentado o ampliado.
